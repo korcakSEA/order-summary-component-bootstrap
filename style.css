@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root{
+
+  /* ** Font ** */
+  --font-primary : "Red Hat Display", sans-serif;
+
+  /* * Font Weight * */
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
+
+  /* * Colors * */
+  /* Primary */
+  --color-blue-100: hsl(225, 100%, 94%);
+  --color-blue-700: hsl(245, 75%, 52%);
+  --hsl-blue-700:245, 75%, 52%;
+
+  /* Neutral */
+  --color-blue-50: hsl(225, 100%, 98%);
+  --color-gray-600: hsl(224, 23%, 55%);
+  --color-blue-950: hsl(223, 47%, 23%);
+
+}
+
+/* ** Element level Global Styling ** */
+body{
+  font-family: var(--font-primary) !important;
+  background-color: var(--color-blue-100);
+  background-image: url("./images/pattern-background-mobile.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: top;
+}
+
+/* Global Styling */
+.card{
+  width : min(88%, 28.125rem);
+}
+
+/* Utility Styling */
+.bg-primary{
+  background-color: var(--color-blue-50) !important;
+}
+
+.btn-primary{
+  background-color: var(--color-blue-700) !important;
+}
+
+.btn-primary:hover{
+  background-color: hsla(var(--hsl-blue-700), 0.6) !important ;
+  border: 1px solid transparent;
+}
+
+.btn.bg-transparent:hover{
+  color: var(--color-blue-950) !important;
+}
+
+.btn.btn-link:hover{
+  text-decoration: none;
+  color: var(--color-blue-700);
+}
+
+.fs-7{
+  font-size: 0.875rem !important;
+  font-weight: 900 !important;
+}
+
+@media (min-width: 48rem){
+  body{
+    background-image: url("./images/pattern-background-desktop.svg");
+  }
+}
